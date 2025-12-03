@@ -1,0 +1,79 @@
+[
+  {
+    "industry": "manufacturing",
+    "description": "Companies that produce physical goods through transformation of raw materials",
+    "required_modules": ["fin_001", "fin_002", "fin_003", "scm_001", "scm_002", "mfg_001", "mfg_004"],
+    "recommended_modules": ["mfg_002", "mfg_003", "hr_001", "hr_003", "scm_003", "scm_004", "fin_004", "sales_001"],
+    "optional_modules": ["analytics_001", "sales_002", "hr_002", "hr_004"]
+  },
+  {
+    "industry": "retail",
+    "description": "Businesses selling products directly to consumers through physical or online stores",
+    "required_modules": ["fin_001", "fin_002", "fin_003", "scm_001", "sales_001", "retail_001"],
+    "recommended_modules": ["sales_002", "hr_001", "hr_003", "scm_003", "ecom_001"],
+    "optional_modules": ["analytics_001", "hr_002", "scm_004"]
+  },
+  {
+    "industry": "ecommerce",
+    "description": "Online-only retail businesses selling through digital channels",
+    "required_modules": ["fin_001", "fin_002", "fin_003", "scm_001", "sales_001", "ecom_001"],
+    "recommended_modules": ["scm_003", "sales_002", "analytics_001", "hr_001"],
+    "optional_modules": ["scm_004", "hr_002"]
+  },
+  {
+    "industry": "healthcare",
+    "description": "Medical facilities, clinics, hospitals, and healthcare service providers",
+    "required_modules": ["fin_001", "fin_002", "fin_003", "hr_001", "compliance_001", "health_001"],
+    "recommended_modules": ["scm_001", "scm_002", "hr_002", "hr_003", "fin_004", "mfg_003"],
+    "optional_modules": ["analytics_001", "sales_003", "hr_004"]
+  },
+  {
+    "industry": "construction",
+    "description": "Construction companies, contractors, and building service providers",
+    "required_modules": ["fin_001", "fin_002", "fin_003", "prj_001", "prj_002", "fin_004"],
+    "recommended_modules": ["scm_002", "hr_001", "hr_003", "sales_003", "scm_001"],
+    "optional_modules": ["analytics_001", "hr_002", "sales_002"]
+  },
+  {
+    "industry": "professional_services",
+    "description": "Consulting firms, law offices, accounting firms, and service-based businesses",
+    "required_modules": ["fin_001", "fin_002", "fin_003", "hr_001", "prj_001"],
+    "recommended_modules": ["prj_002", "hr_002", "sales_002", "hr_004"],
+    "optional_modules": ["analytics_001", "sales_001"]
+  },
+  {
+    "industry": "wholesale",
+    "description": "Distributors and wholesalers selling products in bulk to retailers or businesses",
+    "required_modules": ["fin_001", "fin_002", "fin_003", "scm_001", "scm_002", "sales_001"],
+    "recommended_modules": ["scm_003", "scm_004", "sales_002", "hr_001", "analytics_001"],
+    "optional_modules": ["hr_002", "fin_004"]
+  },
+  {
+    "industry": "logistics",
+    "description": "Transportation, warehousing, and logistics service providers",
+    "required_modules": ["fin_001", "fin_002", "fin_003", "scm_001", "scm_003", "fin_004"],
+    "recommended_modules": ["hr_001", "hr_003", "sales_003", "analytics_001"],
+    "optional_modules": ["hr_002", "sales_002"]
+  },
+  {
+    "industry": "hospitality",
+    "description": "Hotels, restaurants, catering, and hospitality service businesses",
+    "required_modules": ["fin_001", "fin_002", "fin_003", "hr_001", "hr_003", "retail_001"],
+    "recommended_modules": ["scm_001", "scm_002", "hr_002", "sales_002"],
+    "optional_modules": ["analytics_001", "hr_004"]
+  },
+  {
+    "industry": "technology",
+    "description": "Software companies, SaaS providers, IT services, and tech product companies",
+    "required_modules": ["fin_001", "fin_002", "fin_003", "hr_001", "prj_001"],
+    "recommended_modules": ["sales_002", "hr_004", "analytics_001", "sales_001"],
+    "optional_modules": ["hr_002", "sales_003", "prj_002"]
+  },
+  {
+    "industry": "food_beverage",
+    "description": "Food processing, beverage production, and food distribution companies",
+    "required_modules": ["fin_001", "fin_002", "fin_003", "scm_001", "scm_002", "mfg_001", "mfg_003", "compliance_001"],
+    "recommended_modules": ["scm_003", "scm_004", "hr_001", "hr_003", "fin_004"],
+    "optional_modules": ["analytics_001", "hr_002", "sales_001"]
+  }
+]

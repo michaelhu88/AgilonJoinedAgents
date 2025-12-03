@@ -1,0 +1,236 @@
+[
+  {
+    "id": "fin_001",
+    "name": "General Ledger",
+    "description": "Core accounting and financial reporting system for tracking all financial transactions",
+    "category": "Finance",
+    "complexity": "medium",
+    "dependencies": [],
+    "typical_industries": ["all"]
+  },
+  {
+    "id": "fin_002",
+    "name": "Accounts Payable",
+    "description": "Manage vendor invoices, payments, and supplier relationships",
+    "category": "Finance",
+    "complexity": "low",
+    "dependencies": ["fin_001"],
+    "typical_industries": ["all"]
+  },
+  {
+    "id": "fin_003",
+    "name": "Accounts Receivable",
+    "description": "Track customer invoices, payments, and credit management",
+    "category": "Finance",
+    "complexity": "low",
+    "dependencies": ["fin_001"],
+    "typical_industries": ["all"]
+  },
+  {
+    "id": "fin_004",
+    "name": "Fixed Assets",
+    "description": "Manage asset lifecycle, depreciation, and capital expenditures",
+    "category": "Finance",
+    "complexity": "medium",
+    "dependencies": ["fin_001"],
+    "typical_industries": ["manufacturing", "construction", "healthcare", "logistics"]
+  },
+  {
+    "id": "hr_001",
+    "name": "Human Resources Management",
+    "description": "Employee records, organizational structure, and HR processes",
+    "category": "Human Resources",
+    "complexity": "medium",
+    "dependencies": [],
+    "typical_industries": ["all"]
+  },
+  {
+    "id": "hr_002",
+    "name": "Payroll",
+    "description": "Salary processing, tax calculations, and compensation management",
+    "category": "Human Resources",
+    "complexity": "high",
+    "dependencies": ["hr_001"],
+    "typical_industries": ["all"]
+  },
+  {
+    "id": "hr_003",
+    "name": "Time & Attendance",
+    "description": "Track employee work hours, shifts, and attendance patterns",
+    "category": "Human Resources",
+    "complexity": "low",
+    "dependencies": ["hr_001"],
+    "typical_industries": ["manufacturing", "retail", "healthcare", "hospitality"]
+  },
+  {
+    "id": "hr_004",
+    "name": "Talent Management",
+    "description": "Recruiting, onboarding, performance reviews, and learning management",
+    "category": "Human Resources",
+    "complexity": "medium",
+    "dependencies": ["hr_001"],
+    "typical_industries": ["all"]
+  },
+  {
+    "id": "scm_001",
+    "name": "Inventory Management",
+    "description": "Track stock levels, locations, movements, and reorder points",
+    "category": "Supply Chain",
+    "complexity": "medium",
+    "dependencies": [],
+    "typical_industries": ["manufacturing", "retail", "wholesale", "ecommerce", "healthcare"]
+  },
+  {
+    "id": "scm_002",
+    "name": "Procurement",
+    "description": "Purchase requisitions, RFQs, purchase orders, and supplier management",
+    "category": "Supply Chain",
+    "complexity": "medium",
+    "dependencies": ["fin_002"],
+    "typical_industries": ["manufacturing", "construction", "healthcare", "retail"]
+  },
+  {
+    "id": "scm_003",
+    "name": "Warehouse Management",
+    "description": "Advanced warehouse operations, bin locations, picking, and shipping",
+    "category": "Supply Chain",
+    "complexity": "high",
+    "dependencies": ["scm_001"],
+    "typical_industries": ["logistics", "wholesale", "ecommerce", "manufacturing"]
+  },
+  {
+    "id": "scm_004",
+    "name": "Demand Planning",
+    "description": "Forecasting, demand analysis, and inventory optimization",
+    "category": "Supply Chain",
+    "complexity": "high",
+    "dependencies": ["scm_001"],
+    "typical_industries": ["manufacturing", "retail", "wholesale"]
+  },
+  {
+    "id": "mfg_001",
+    "name": "Production Planning",
+    "description": "Manufacturing orders, scheduling, capacity planning, and MRP",
+    "category": "Manufacturing",
+    "complexity": "high",
+    "dependencies": ["scm_001"],
+    "typical_industries": ["manufacturing"]
+  },
+  {
+    "id": "mfg_002",
+    "name": "Shop Floor Control",
+    "description": "Real-time production tracking, work orders, and labor reporting",
+    "category": "Manufacturing",
+    "complexity": "high",
+    "dependencies": ["mfg_001"],
+    "typical_industries": ["manufacturing"]
+  },
+  {
+    "id": "mfg_003",
+    "name": "Quality Management",
+    "description": "Quality control, inspections, non-conformance tracking, and compliance",
+    "category": "Manufacturing",
+    "complexity": "medium",
+    "dependencies": [],
+    "typical_industries": ["manufacturing", "healthcare", "food_beverage"]
+  },
+  {
+    "id": "mfg_004",
+    "name": "Bill of Materials (BOM)",
+    "description": "Product structures, components, routings, and engineering changes",
+    "category": "Manufacturing",
+    "complexity": "medium",
+    "dependencies": ["scm_001"],
+    "typical_industries": ["manufacturing"]
+  },
+  {
+    "id": "sales_001",
+    "name": "Sales Order Management",
+    "description": "Quote-to-cash process, order entry, and fulfillment tracking",
+    "category": "Sales",
+    "complexity": "medium",
+    "dependencies": ["fin_003"],
+    "typical_industries": ["all"]
+  },
+  {
+    "id": "sales_002",
+    "name": "CRM (Customer Relationship Management)",
+    "description": "Customer data, interactions, opportunities, and sales pipeline",
+    "category": "Sales",
+    "complexity": "medium",
+    "dependencies": [],
+    "typical_industries": ["all"]
+  },
+  {
+    "id": "sales_003",
+    "name": "Field Service Management",
+    "description": "Service scheduling, technician dispatch, and mobile workforce management",
+    "category": "Sales",
+    "complexity": "high",
+    "dependencies": ["sales_002"],
+    "typical_industries": ["construction", "utilities", "healthcare", "technology"]
+  },
+  {
+    "id": "prj_001",
+    "name": "Project Management",
+    "description": "Project planning, tasks, milestones, and resource allocation",
+    "category": "Project Management",
+    "complexity": "medium",
+    "dependencies": [],
+    "typical_industries": ["construction", "consulting", "technology", "professional_services"]
+  },
+  {
+    "id": "prj_002",
+    "name": "Project Accounting",
+    "description": "Project budgets, cost tracking, billing, and profitability analysis",
+    "category": "Project Management",
+    "complexity": "high",
+    "dependencies": ["prj_001", "fin_001"],
+    "typical_industries": ["construction", "consulting", "professional_services"]
+  },
+  {
+    "id": "ecom_001",
+    "name": "E-commerce Integration",
+    "description": "Online store integration, order sync, and multi-channel management",
+    "category": "E-commerce",
+    "complexity": "medium",
+    "dependencies": ["scm_001", "sales_001"],
+    "typical_industries": ["ecommerce", "retail"]
+  },
+  {
+    "id": "analytics_001",
+    "name": "Business Intelligence & Reporting",
+    "description": "Dashboards, KPIs, custom reports, and data analytics",
+    "category": "Analytics",
+    "complexity": "medium",
+    "dependencies": [],
+    "typical_industries": ["all"]
+  },
+  {
+    "id": "compliance_001",
+    "name": "Regulatory Compliance",
+    "description": "Industry-specific compliance tracking, audits, and regulatory reporting",
+    "category": "Compliance",
+    "complexity": "high",
+    "dependencies": [],
+    "typical_industries": ["healthcare", "food_beverage", "pharmaceutical", "finance"]
+  },
+  {
+    "id": "health_001",
+    "name": "Patient Management",
+    "description": "Patient records, appointments, medical history, and HIPAA compliance",
+    "category": "Healthcare",
+    "complexity": "high",
+    "dependencies": ["compliance_001"],
+    "typical_industries": ["healthcare"]
+  },
+  {
+    "id": "retail_001",
+    "name": "Point of Sale (POS)",
+    "description": "Multi-location POS, inventory sync, and omnichannel sales",
+    "category": "Retail",
+    "complexity": "medium",
+    "dependencies": ["scm_001", "sales_001"],
+    "typical_industries": ["retail", "hospitality", "food_beverage"]
+  }
+]

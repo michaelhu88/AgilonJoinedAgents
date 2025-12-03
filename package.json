@@ -1,0 +1,17 @@
+{
+  "name": "agilon-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Combined PlanningAgent + CodingAgent monorepo for ERP development workflow",
+  "scripts": {
+    "start:planning-backend": "cd planning/backend && python main.py",
+    "start:planning-frontend": "cd planning/frontend && npm start",
+    "start:coding": "cd coding && npm run dev",
+    "install:planning": "cd planning/frontend && npm install",
+    "install:coding": "cd coding && npm install",
+    "install:all": "npm run install:planning && npm run install:coding"
+  },
+  "keywords": ["erp", "planning", "coding", "ai", "agent"],
+  "author": "",
+  "license": "MIT"
+}
